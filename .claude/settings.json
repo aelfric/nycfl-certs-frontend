@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/CLAUDE.md)",
+      "Edit(/docs/agents/**)",
+      "Edit(/.claude/settings.json)"
+    ],
+    "ask": [
+      "Edit(/src/**)",
+      "Edit(/public/**)",
+      "Edit(/openapi/**)",
+      "Edit(/package.json)",
+      "Edit(/*.config.js)",
+      "Edit(/.github/**)",
+      "Edit(/GLOSSARY.md)",
+      "Edit(/docs/adr/**)"
+    ]
+  }
+}

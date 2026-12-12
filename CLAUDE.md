@@ -1,6 +1,10 @@
 # CLAUDE.md
 
-This project is mostly written by humans. Do not edit files without explicit permission.
+This project is mostly written by humans.
+
+- **Ask first** before editing application code, tests, or build config: `src/`, `public/`, `openapi/`, `package.json`, `vite.config.js`, `eslint.config.js`, CI workflows, and anything else not listed below.
+- **Agents may manage** their own config without asking: `CLAUDE.md`, `docs/agents/`, `.claude/settings.json`.
+- **`GLOSSARY.md` and `docs/adr/`** are project knowledge: propose changes, don't write them unprompted.
 
 ## Agent skills
 
