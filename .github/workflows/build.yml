@@ -38,8 +38,7 @@ jobs:
         if: github.event_name == 'push'
         with:
           source: "build"
-          destination: "/public/ballot-example"
-          user: deploy-ballot-example
+          user: deploy-certs-frontend
           key: ${{ secrets.SSH_DEPLOY_KEY }}
       - name: 📂 Sync Files
         if: github.ref == 'refs/heads/master'
