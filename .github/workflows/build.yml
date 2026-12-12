@@ -28,12 +28,19 @@ jobs:
           cache: "npm"
       - run: npm ci --ignore-scripts
       - run: npm test -- --coverage
-      - run: npm run lint --if-present
-      - run: npm run build --if-present
+      - run: npm run lint
+      - run: npm run build
       - name: SonarQube Scan
         uses: SonarSource/sonarqube-scan-action@e805d875275f728fac1885b413934be6d7c63f65 # v8.4.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      - uses: aelfric/rclone-deploy@v1.0.0
+        if: github.event_name == 'push'
+        with:
+          source: "build"
+          destination: "/public/ballot-example"
+          user: deploy-ballot-example
+          key: ${{ secrets.SSH_DEPLOY_KEY }}
       - name: 📂 Sync Files
         if: github.ref == 'refs/heads/master'
         uses: SamKirkland/web-deploy@8a74c6948a31575b5776ff1e8304d5c2aef5bdbd # v1
