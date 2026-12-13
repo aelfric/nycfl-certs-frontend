@@ -1,9 +1,8 @@
 import { describe, it, expect } from "vitest";
 import { render } from "@testing-library/react";
 import { Enums, EventDisplay } from "./event-display";
-import { createRoutesStub, Outlet } from "react-router";
+import { createRoutesStub, Outlet, MemoryRouter } from "react-router";
 import { screen } from "@testing-library/react";
-import { MemoryRouter } from "react-router";
 
 describe("Event Display", () => {
   const events = [
@@ -59,11 +58,7 @@ describe("Event Display", () => {
   ]);
 
   it("Renders", async () => {
-    render(
-      <MemoryRouter initialEntries={["/tournaments/1/events/1"]}>
-        <Stub initialEntries={["/tournaments/1/events/1"]} />
-      </MemoryRouter>,
-    );
+    render(<Stub initialEntries={["/tournaments/1/events/1"]} />);
     expect(await screen.findByText("Event Name:")).toBeInTheDocument();
   });
 });
