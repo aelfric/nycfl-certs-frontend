@@ -6,7 +6,7 @@ import {
 import { Interface, NoTournamentSelected } from "./Interface";
 import { Certificates, Postings, Slides } from "./certificates";
 import { User } from "oidc-client-ts";
-import { redirect } from "react-router-dom";
+import { redirect } from "react-router";
 import { TournamentApi } from "./tournament-api";
 import * as EventDisplay from "./features/event-display";
 import * as Tournament from "./features/tournament";

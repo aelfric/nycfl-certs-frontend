@@ -7,7 +7,7 @@ import {
   useOutletContext,
   useParams,
 } from "react-router";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 import { CompetitionEvent } from "../../api/types";
 
 export type Enums = {

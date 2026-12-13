@@ -7,7 +7,7 @@ import styles from "./App.module.css";
 import cx from "classnames";
 import { FileInput, FormTextInput, SubmitButton } from "./Inputs";
 import { FileListing } from "./FileListing";
-import { NavLink } from "react-router-dom";
+import { NavLink } from "react-router";
 import { Tournament } from "./api/types";
 
 export function Interface() {

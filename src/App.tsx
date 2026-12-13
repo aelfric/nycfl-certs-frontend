@@ -1,5 +1,5 @@
 import "./App.css";
-import { RouterProvider } from "react-router";
+import { RouterProvider } from "react-router/dom";
 import { useAuth } from "react-oidc-context";
 import { router } from "./routes";
 

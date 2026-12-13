@@ -1,5 +1,5 @@
 import { TournamentApi } from "../../tournament-api";
-import { ActionFunctionArgs, redirect } from "react-router-dom";
+import { ActionFunctionArgs, redirect } from "react-router";
 
 export async function action<Context>(
   this: TournamentApi,
