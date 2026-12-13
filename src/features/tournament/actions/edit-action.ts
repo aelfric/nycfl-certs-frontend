@@ -1,4 +1,4 @@
-import { ActionFunctionArgs } from "react-router-dom";
+import { ActionFunctionArgs } from "react-router";
 import { TournamentApi } from "../../../tournament-api";
 import { emptyToNull } from "../../../utils";
 import {TournamentForEdit} from "../../../api/types";

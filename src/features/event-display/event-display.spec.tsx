@@ -3,7 +3,7 @@ import { render } from "@testing-library/react";
 import { Enums, EventDisplay } from "./event-display";
 import { createRoutesStub, Outlet } from "react-router";
 import { screen } from "@testing-library/react";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter } from "react-router";
 
 describe("Event Display", () => {
   const events = [

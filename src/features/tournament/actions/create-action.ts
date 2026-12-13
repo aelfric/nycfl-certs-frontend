@@ -1,4 +1,4 @@
-import { ActionFunctionArgs, redirect } from "react-router-dom";
+import { ActionFunctionArgs, redirect } from "react-router";
 import { TournamentApi } from "../../../tournament-api";
 
 export async function createAction(
