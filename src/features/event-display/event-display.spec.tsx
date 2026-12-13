@@ -1,8 +1,7 @@
-import { describe, it, expect } from "vitest";
-import { render } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
+import { render, screen } from "@testing-library/react";
 import { Enums, EventDisplay } from "./event-display";
-import { createRoutesStub, Outlet, MemoryRouter } from "react-router";
-import { screen } from "@testing-library/react";
+import { createRoutesStub, Outlet } from "react-router";
 
 describe("Event Display", () => {
   const events = [
